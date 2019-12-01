@@ -1,10 +1,11 @@
 ### ## # Welcome to the Project-Data-Representation-Querying wiki!
 Once the Project is running, the user had the option to view the already existing books in the database or to create their own. 
 
-Navigate to the Add page using the nav bar at the top of the web page, this allows to add new books to the database,
-after entering the details press the button at the bottom of the page to add a new book.
+The user can navigate to the Add tab and add a new book to the database after filling in the details for it, 
+then the button at the bottom of the page has to be pressed for the information to be submitted to the database, 
+so that it can show up on the display/view page
 
-Once a new book is added then navigate to the display page, this allows to view the added book.
+Once a new book is added then navigate to the display/view page, this allows to view the added book.
 
 Under each new added book there are two buttons one to delete the entry from the database another to change it.
 
