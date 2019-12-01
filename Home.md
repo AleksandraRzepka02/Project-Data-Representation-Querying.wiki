@@ -1,6 +1,6 @@
 ### ## # Welcome to the Project-Data-Representation-Querying wiki!
 Once the Project is running, the user had the option to view the already existing books in the database or to create their own. 
-
+![1](https://github.com/1.png).
 Navigate to the Add page using the nav bar at the top of the web page, this allows to add new books to the database,
 after entering the details press the button at the bottom of the page to add a new boook.
 
